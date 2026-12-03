@@ -5,5 +5,5 @@
 Thank you for checking out my open-source projects! If any of them saved you time or proved helpful, giving the repository a **⭐ Star** or buying me a coffee via WeChat below means a lot:
 
 <p align="center">
-  <img src="./assets/wechat-sponsor.jpg" width="240" alt="CZR 微信赞赏码 / WeChat Sponsor" />
+  <img src="./assets/wechat-sponsor.jpg" width="260" alt="CZR 微信赞赏码 / WeChat Sponsor" />
 </p>
